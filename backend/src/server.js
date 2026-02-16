@@ -34,5 +34,5 @@ app.use((err, req, res, next) => {
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
-  console.log(N-VA Events API running on port );
+  console.log(`N-VA Events API running on port ${PORT}`);
 });
